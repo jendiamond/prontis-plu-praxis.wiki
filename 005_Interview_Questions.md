@@ -22,7 +22,7 @@ Vue.js Interview Questions
 12. [What is VUE-resource, how can you install Vue Resource ?](https://www.onlineinterviewquestions.com/vue-js-interview-questions/#question12)
 13. [How to create Constants in Vue js.](https://www.onlineinterviewquestions.com/vue-js-interview-questions/#question13)
 14. [What is virtual dom in Vuejs?](https://www.onlineinterviewquestions.com/vue-js-interview-questions/#question14)
-15. Why we need Vue.js mixins?](https://www.onlineinterviewquestions.com/vue-js-interview-questions/#question15)
+15. [Why we need Vue.js mixins?](https://www.onlineinterviewquestions.com/vue-js-interview-questions/#question15)
 16. [What is Vuex?](https://www.onlineinterviewquestions.com/vue-js-interview-questions/#question16)
 17. [What are filters in Vuejs?](https://www.onlineinterviewquestions.com/vue-js-interview-questions/#question17)
 18. [How to create a component in Vue js?](https://www.onlineinterviewquestions.com/vue-js-interview-questions/#question18)
