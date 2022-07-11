@@ -28,3 +28,7 @@ Vue.js Interview Questions
 18. [How to create a component in Vue js?](https://www.onlineinterviewquestions.com/vue-js-interview-questions/#question18)
 19. [How to import js file in the Vue component?](https://www.onlineinterviewquestions.com/vue-js-interview-questions/#question19)
 20. [How to call rest API from Vue js?](https://www.onlineinterviewquestions.com/vue-js-interview-questions/#question20)
+
+## Nuxt
+If you’re looking to build Azure Static Web Apps, then Nuxt.js can help you. Nuxt.js is an intuitive web framework based on official Vue.js libraries, Node.js, and powerful development tools, such as Webpack, Bubble, and PostCSS. Visit Nuxt.js - The Intuitive Vue Framework (https://nuxtjs.org/ for an overview).
+
