@@ -1,4 +1,5 @@
-# Welcome to the prontis-plu-praxis wiki!
+# The Prontis Plu Praxis Wiki
 
-[Git Commits]()
-[Conventional Commits]()
+[HTML]() | [CSS]() | [Vanilla Jaca Script]() | [Git]() | [The Terminal]()
+
+
